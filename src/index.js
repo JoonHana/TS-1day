@@ -1,0 +1,16 @@
+"use strict";
+let myString = "JoonWon";
+console.log("String:", myString);
+let myNumber = 100;
+console.log("Number:", myNumber);
+let myBoolean = true;
+console.log("Boolean:", myBoolean);
+let myNull = null;
+console.log("Null:", myNull);
+let myAny = "";
+myAny = "JoonWon";
+console.log("Any string:", myAny);
+myAny = 101;
+console.log("changed to number:", myAny);
+myAny = true;
+console.log("changed to boolean:", myAny);
